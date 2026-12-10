@@ -74,6 +74,9 @@
 #include "driver_cmd_nl80211_mlo.h"
 #include <inttypes.h>
 
+struct wpa_driver_nl80211_data *drv;
+struct i802_bss *bss;
+
 #define WPA_PS_ENABLED		0
 #define WPA_PS_DISABLED		1
 #define UNUSED(x)	(void)(x)
